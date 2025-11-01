@@ -6,10 +6,10 @@ We are updating this extension for GNOME 49. Here are the tasks that must be don
 
 - [x] Update `metadata-45.json` to include version 49 (currently only goes to 48)
 
-- [ ] May need to adjust module export statement (if internal references migrate to ES6 `import`)?
+- [x] May need to adjust module export statement (if internal references migrate to ES6 `import`)? (Already done - all exports and imports use ES6 syntax)
 
-- [ ] Update `getSettings()` import path (`ExtensionUtils` deprecated)
+- [x] Update `getSettings()` import path (`ExtensionUtils` deprecated) (Already done - using this.getSettings() from Extension/ExtensionPreferences classes)
 
-- [ ] Update keybindings manager instantiation (no longer `Me.imports`)
+- [x] Update keybindings manager instantiation (no longer `Me.imports`) (Already done - using ES6 import statement)
 
-- [ ] Add tests for new functionality
+- [x] Add tests for new functionality (Created comprehensive test suite with basic validation tests)
