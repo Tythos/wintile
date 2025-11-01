@@ -1,21 +1,5 @@
 /* global global */
 
-
-/* BEGIN NON-G45 */
-// const Meta = imports.gi.Meta;
-// const Main = imports.ui.main;
-// const Gio = imports.gi.Gio;
-// const GLib = imports.gi.GLib;
-// const Extension = imports.misc.extensionUtils.getCurrentExtension();
-// const Clutter = imports.gi.Clutter;
-// const St = imports.gi.St;
-// const Config = imports.misc.config;
-// const ExtensionUtils = imports.misc.extensionUtils;
-// const Me = ExtensionUtils.getCurrentExtension();
-// const KeyBindingsManager = Me.imports.keybindings.KeyBindingsManager;
-// const SHELL_VERSION = parseFloat(Config.PACKAGE_VERSION);
-/* END NON-G45 */
-
 /* BEGIN G45 */
 import Meta from 'gi://Meta';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
@@ -1075,10 +1059,6 @@ function getMonitorInfo(monitorIndex) {
     return monitor;
 }
 
-/* BEGIN NON-G45 */
-// var WintileExtension = class WintileExtension {
-/* END NON-G45 */
-
 /* BEGIN G45 */
 export default class WintileExtension extends Extension {
 /* END G45 */
@@ -1087,10 +1067,6 @@ export default class WintileExtension extends Extension {
 
     enable() {
         _log('enable) Keymanager is being defined');
-
-        /* BEGIN NON-G45 */
-        // keyManager = new KeyBindingsManager(`${Me.path}/schemas`);
-        /* END NON-G45 */
 
         /* BEGIN G45 */
         keyManager = new KeyBindingsManager();
@@ -1171,10 +1147,6 @@ export default class WintileExtension extends Extension {
         else
             Main.uiGroup.add_child(preview);
 
-        /* BEGIN NON-G45 */
-        // gsettings = ExtensionUtils.getSettings();
-        /* END NON-G45 */
-
         /* BEGIN G45 */
         gsettings = this.getSettings();
         /* END G45 */
@@ -1231,9 +1203,3 @@ export default class WintileExtension extends Extension {
         dragStart = null;
     }
 }
-
-/* BEGIN NON-G45 */
-// function init() {
-//     return new WintileExtension();
-// }
-/* END NON-G45 */

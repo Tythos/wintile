@@ -2,7 +2,7 @@ We are updating this extension for GNOME 49. Here are the tasks that must be don
 
 - [x] Activate ES6 module code (uncomment G45 sections)
 
-- [ ] Remove old imports code (delete NON-G45 sections)
+- [x] Remove old imports code (delete NON-G45 sections)
 
 - [ ] Update `metadata-45.json` to include version 49 (currently only goes to 48)
 

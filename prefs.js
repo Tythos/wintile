@@ -1,21 +1,10 @@
 'use strict';
 
-/* BEGIN NON-G45 */
-// const Gio = imports.gi.Gio;
-// const Gtk = imports.gi.Gtk;
-// const ExtensionUtils = imports.misc.extensionUtils;
-// const Me = ExtensionUtils.getCurrentExtension();
-/* END NON-G45 */
-
 /* BEGIN G45 */
 import Gio from 'gi://Gio';
 import Gtk from 'gi://Gtk';
 import {ExtensionPreferences} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 /* END G45 */
-
-/* BEGIN NON-G45 */
-// function buildPrefsWidget() {
-/* END NON-G45 */
 
 /* BEGIN G45 */
 export default class WinTileExtensionPreferences extends ExtensionPreferences {
@@ -24,30 +13,12 @@ export default class WinTileExtensionPreferences extends ExtensionPreferences {
 
         let builder = Gtk.Builder.new();
 
-        /* BEGIN NON-G45 */
-        // builder.add_from_file(`${Me.path}/settings.ui`);
-        /* END NON-G45 */
-
         /* BEGIN G45 */
         builder.add_from_file(`${this.path}/settings.ui`);
         /* END G45 */
 
         let gridPage = builder.get_object('gridPage');
         let behaviorPage = builder.get_object('behaviorPage');
-
-        /* BEGIN NON-G45 */
-        // let window = new Gtk.Box({
-        //     orientation: Gtk.Orientation.VERTICAL,
-        //     spacing: 10,
-        //     margin_top: 20,
-        //     margin_bottom: 20,
-        //     margin_start: 20,
-        //     margin_end: 20
-        // });
-        // window.append(gridPage);
-        // window.append(behaviorPage);
-        // let gsettings = ExtensionUtils.getSettings();
-        /* END NON-G45 */
 
         /* BEGIN G45 */
         window.add(gridPage);
@@ -100,17 +71,7 @@ export default class WinTileExtensionPreferences extends ExtensionPreferences {
 
         // make sure that the non-ultrawide menu is hidden unless it's enabled
         toggleUltrawide();
-
-        /* BEGIN NON-G45 */
-        // return window;
-        /* END NON-G45 */
     }
 /* BEGIN G45 */
 }
 /* END G45 */
-
-/* BEGIN NON-G45 */
-// function init() {
-//     console.log('init');
-// }
-/* END NON-G45 */
