@@ -177,16 +177,13 @@ function moveApp(app, loc) {
 
         moveAppCoordinates(app, x, y, w, h);
         if (loc.height === rowCount && loc.width === colCount) {
-            // Maximize
+            // Maximize - only when taking up full grid
             _log('moveApp) maximize');
             app.maximize();
-        } else if (loc.height === rowCount && !config.gap) {
-            // Maximize vertically
-            _log('moveApp) maximize - v');
-            app.maximize();
-        } else if (loc.width === colCount && !config.gap) {
-            // Maximize horizontally
-            _log('moveApp) maximize - h');
+        } else if (loc.height === rowCount && loc.width === colCount && !config.gap) {
+            // This condition is now redundant with the above, but kept for clarity
+            // Maximize vertically AND horizontally (full maximize)
+            _log('moveApp) maximize - full');
             app.maximize();
         }
     }
