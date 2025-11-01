@@ -220,7 +220,7 @@ function moveApp(app, loc) {
  */
 function unMaximizeIfMaximized(app) {
     if (app.maximized_horizontally || app.maximized_vertically)
-        app.unmaximize(Meta.MaximizeFlags.BOTH);
+        app.unmaximize();
 }
 
 /**
